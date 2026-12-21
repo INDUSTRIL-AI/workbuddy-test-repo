@@ -3,5 +3,5 @@ def main():
     print("This file was created locally and is ready to be uploaded to GitHub.")
 
 
-if __name__ == "__;main__":
+if __name__ == "__main__":
     main()
